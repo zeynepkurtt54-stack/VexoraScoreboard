@@ -1,0 +1,9 @@
+name: VexoraScoreboard
+version: 1.0.0
+main: com.yusuf.vexorascoreboard.VexoraScoreboardPlugin
+api-version: "1.21"
+commands:
+  vscore:
+    description: Scoreboard durumunu yeniler veya acar/kapatir
+    usage: /vscore
+    
